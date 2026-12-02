@@ -1,5 +1,7 @@
 # Agent Cost Saver
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/agent-cost-saver/blob/main/LICENSE)
+
 A free guide and four small scripts that help you spend fewer tokens with Claude Code, Cursor and Codex.
 
 Most of the waste comes from a few habits and a few big files. This pack shows you which ones, then lets you measure before and after. It does not promise a percent saved. Nobody can, without seeing your work.
