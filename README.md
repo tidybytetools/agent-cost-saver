@@ -86,7 +86,7 @@ The hook also needs Claude Code and `bash`.
 
 ## Next step
 
-If you want a set of agent skills, hooks and instruction files in one purchase, the [All Tidy Byte Agent Packs](https://tidybyte.gumroad.com/l/all-agent-packs) bundle is $19.
+If you want a set of agent skills, hooks and instruction files in one purchase, the [All Tidy Byte Agent Packs](https://tidybyte.gumroad.com/l/all-agent-packs?utm_source=github&utm_medium=readme&utm_campaign=agent-cost-saver) bundle is $19.
 
 Website: https://tidybytetools.com/tools/agent-cost-saver/
 
